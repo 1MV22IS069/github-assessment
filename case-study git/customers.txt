@@ -1,5 +1,0 @@
-customer details as below
-id - 101
-name - adam 
-mobile number - 9876543210
-email - adam@gmail.com
